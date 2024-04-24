@@ -1,0 +1,77 @@
+#!/usr/bin/env ruby
+
+require 'pathname'
+
+def blog_path
+  path = Pathname.getwd.expand_path
+
+  while path.to_s != "/"
+    return path if File.exist? path.join "_config.yml"
+    path = path.dirname
+  end
+end
+
+def posts_path
+  blog_path.join 'collections', '_posts'
+end
+
+def normalized_filename(filename)
+  normalized = filename.downcase
+  normalized.gsub! /[^a-z]+/, '-'
+  normalized.gsub! /^\-*/, ''
+  normalized.gsub! /\-*$/, ''
+  return normalized
+end
+
+def post_filename(name, date)
+  posts_path.join "#{date.strftime('%Y-%m-%d')}-#{normalized_filename(name)}.markdown"
+end
+
+def post_content(name, categories, date)
+return <<HERE
+---
+layout: post
+title:  "#{name}"
+date:   #{date.strftime('%Y-%m-%d %H:%M:%S')}
+categories: #{categories}
+---
+Find me in #{post_filename(name, date)}
+
+[example link](http://example.org)
+
+Jekyll also offers powerful support for code snippets:
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, #{name}"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+and graphviz visualizations:
+
+{% graphviz neato %}
+digraph {
+node [shape=circle, style=filled];
+Kafka      -> "Service Mesh"
+GraphQL    -> "Service Mesh"
+WebServer1 -> "Service Mesh"
+WebServer2 -> "Service Mesh"
+WebServer3 -> "Service Mesh"
+}
+{% endgraphviz %}
+HERE
+end
+
+post_name = ARGV.join ' '
+
+puts normalized_filename post_name
+date = Time.now
+File.open(post_filename(post_name, date), "a") do |f|
+  f.write post_content post_name, "site", date
+end
+
+puts "Generated content in"
+puts "nvim #{post_filename post_name, date}"
+
