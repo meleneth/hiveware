@@ -1,0 +1,14 @@
+---
+layout: default
+title: systems
+---
+<h1>Systems</h1>
+
+<ul>
+  {% for system in site.systems %}
+    <li>
+      <h2>{{ system.name }}</h2>
+      <p>{{ system.content | markdownify }}</p>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,14 @@
+---
+layout: default
+title: frameworks
+---
+<h1>Frameworks</h1>
+
+<ul>
+  {% for framework in site.frameworks %}
+    <li>
+      <h2>{{ framework.name }}</h2>
+      <p>{{ framework.content | markdownify }}</p>
+    </li>
+  {% endfor %}
+</ul>

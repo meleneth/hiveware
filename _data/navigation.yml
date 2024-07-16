@@ -1,0 +1,16 @@
+- name: Home
+  link: /
+- name: About
+  link: /about.html
+- name: Blog
+  link: /blog.html
+- name: Tools
+  link: /tools.html
+- name: Frameworks
+  link: /frameworks.html
+- name: Languages
+  link: /languages.html
+- name: Systems
+  link: /systems.html
+- name: Projects
+  link: /projects.html
