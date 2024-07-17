@@ -1,8 +1,7 @@
 ---
-layout: post
-title:  "neovim"
-date:   2024-07-15 23:58:21
-categories: site
+name: neovim
+title: heir apparent to vim
+description: neovim + lazyvim = <3
 ---
 
 [neovim INSTALL.md](https://github.com/neovim/neovim/blob/master/INSTALL.md)

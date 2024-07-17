@@ -1,9 +1,12 @@
 ---
-layout: post
-title:  "jekyll"
-date:   2024-07-16 00:13:07
-categories: site
+name: jekyll
+title:  static site generator
+description: ruby based tool
 ---
+# basics
+# collections
+# GraphViz support
+# Docker
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-jekyll.markdown
 
 [example link](http://example.org)

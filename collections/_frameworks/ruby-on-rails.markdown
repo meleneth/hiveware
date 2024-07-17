@@ -1,9 +1,15 @@
 ---
-layout: post
-title:  "Ruby on Rails"
-date:   2024-07-16 18:59:17
-categories: site
+name: Ruby on Rails
+title:  OG web framework
+description: Ruby on Rails is the OG of web frameworks
 ---
+Being able to quickly scaffold a project define tables and have a working prototype that can go directly to production is an incredible thing.
+
+Migrations for DB Schemas, ORM support via ActiveRecord, and a huge community.  Many of the things that are considered 'matter of course' are only included because Rails showed off how good they are.
+
+
+
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-ruby-on-rails.markdown
 
 [example link](http://example.org)

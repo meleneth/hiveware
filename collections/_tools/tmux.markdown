@@ -1,9 +1,10 @@
 ---
-layout: post
-title:  "tmux"
-date:   2024-07-16 18:10:09
-categories: site
+name: tmux
+title:  screen with splits
+description: tmux is a terminal multiplexer.
 ---
+terminfo issues? see Alacritty
+
 # Panes
 
 | purpose | command |

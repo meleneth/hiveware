@@ -1,8 +1,7 @@
 ---
-layout: post
-title:  "ruby"
-date:   2024-07-16 00:25:29
-categories: site
+name: Ruby
+title:  Scripting with a Strong Ecosystem
+description: Ruby is beloved.  It has a large community and is constantly improving.
 ---
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-ruby.markdown
 

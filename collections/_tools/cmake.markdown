@@ -1,6 +1,17 @@
 ---
-name:  cmake
+name: cmake
+title:  build system for modern c++
+description: check it out
 ---
+# basic project
+
+# googletest
+
+# formatting
+
+# linting
+
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-15-cmake.markdown
 
 [example link](http://example.org)

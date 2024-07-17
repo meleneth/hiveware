@@ -1,9 +1,9 @@
 ---
-layout: post
-title:  "kubernetes"
-date:   2024-07-16 00:14:29
-categories: site
+name: Kubernetes
+title:  cloud computing via container orchestration
+description: How to run a local kubernetes cluster for development purposes via KIND
 ---
+# 
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-kubernetes.markdown
 
 [example link](http://example.org)

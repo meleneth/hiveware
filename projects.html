@@ -8,6 +8,8 @@ title: projects
   {% for project in site.projects %}
     <li>
       <h2>{{ project.name }}</h2>
+      <h4>{{ project.title }}</h4>
+      <p>{{ project.description }}</p>
       <p>{{ project.content | markdownify }}</p>
     </li>
   {% endfor %}

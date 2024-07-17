@@ -8,6 +8,8 @@ title: languages
   {% for language in site.languages %}
     <li>
       <h2>{{ language.name }}</h2>
+      <h4>{{ language.title }}</h4>
+      <p>{{ language.description }}</p>
       <p>{{ language.content | markdownify }}</p>
     </li>
   {% endfor %}

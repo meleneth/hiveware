@@ -8,6 +8,8 @@ title: systems
   {% for system in site.systems %}
     <li>
       <h2>{{ system.name }}</h2>
+      <h4>{{ system.title }}</h4>
+      <p>{{ system.description }}</p>
       <p>{{ system.content | markdownify }}</p>
     </li>
   {% endfor %}

@@ -1,6 +1,15 @@
 ---
-name: "gitlab"
+name: GitLab
+title:  source control that you control
+description: running gitlab as a local service along with CI task runner support
 ---
+# gitlab
+# merge requests
+# docker
+
+I have a setup on thinktank in /home/gitlab with a docker-compose and local data files
+
+# task runner
 
 I'm running gitlab in a docker container right now, with a CI runner as well.
 

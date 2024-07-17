@@ -1,8 +1,7 @@
 ---
-layout: post
-title:  "vault"
-date:   2024-07-15 23:59:57
-categories: site
+name: value
+title: secrets management
+description: more great stuff from Hashicorp
 ---
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-15-vault.markdown
 

@@ -1,9 +1,12 @@
 ---
-layout: post
-title:  "zsh"
-date:   2024-07-15 23:58:32
-categories: site
+name: zsh
+title: Shell for moderns
+description: make your shell interactivity pop with a good theme for oh-my-zsh on zsh
 ---
+
+# Zsh
+# oh-my-zsh
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-15-zsh.markdown
 
 [example link](http://example.org)

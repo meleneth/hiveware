@@ -1,9 +1,13 @@
 ---
-layout: post
-title:  "docker"
-date:   2024-07-16 00:24:34
-categories: site
+name: Docker
+title:  Build and run Containers
+description: OG of the container scene 
 ---
+# Docker
+# Docker Compose
+# The Outer Limits - Multi Environment
+# Private Registry
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-docker.markdown
 
 [example link](http://example.org)

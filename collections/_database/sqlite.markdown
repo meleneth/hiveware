@@ -1,32 +1,14 @@
 ---
-layout: post
-title:  "sqlite"
-date:   2024-07-16 18:59:22
-categories: site
+name: Sqlite
+title:  Database as a File as a Library
+description: a fast, capable SQL server for limited applications
 ---
-Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-sqlite.markdown
+SQLite is database in a file.  It is available as a library in most languages.
+It's not great for multiuser access because any write blocks all reads, but there are a great many uses for this incredible SQL engine.
 
-[example link](http://example.org)
+Often, sqlite will be the default driver for development purposes - Ruby on Rails, SQLalchemy are very common here.
 
-Jekyll also offers powerful support for code snippets:
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, sqlite"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
+{% highlight bash %}
+sqlite3 mydatabase
 {% endhighlight %}
-
-and graphviz visualizations:
-
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}

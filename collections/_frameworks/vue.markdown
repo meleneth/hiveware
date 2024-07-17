@@ -1,9 +1,19 @@
 ---
-layout: post
-title:  "vue"
-date:   2024-07-16 00:23:20
-categories: site
+name: Vue.JS
+title:  modern, reactive web components
+description: A delightful to use frontend framework with lots of quality of life
 ---
+
+# Creating a Project
+# Typescript
+# Reactivity
+# The Router
+# Vue Single File Components
+# Components Part II: Slots and Templates
+# Pinia: the data store
+# Docker multi-stage build
+# Configurable Backend URL
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-vue.markdown
 
 [example link](http://example.org)

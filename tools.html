@@ -8,6 +8,8 @@ title: Tools
   {% for tool in site.tools %}
     <li>
       <h2>{{ tool.name }}</h2>
+      <h4>{{ tool.title }}</h4>
+      <p>{{ tool.description }}</p>
       <p>{{ tool.content | markdownify }}</p>
     </li>
   {% endfor %}

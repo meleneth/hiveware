@@ -8,6 +8,8 @@ title: database
   {% for database in site.database %}
     <li>
       <h2>{{ database.name }}</h2>
+      <h4>{{ database.title }}</h4>
+      <p>{{ database.description }}</p>
       <p>{{ database.content | markdownify }}</p>
     </li>
   {% endfor %}

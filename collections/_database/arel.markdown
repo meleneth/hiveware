@@ -1,32 +1,19 @@
 ---
-layout: post
-title:  "SQLAlchemy"
-date:   2024-07-16 18:59:39
-categories: site
+name: ARel
+title:  Relational Algebra for ruby
+description: Build complicated SQL via ruby objects
 ---
-Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-sqlalchemy.markdown
 
-[example link](http://example.org)
+Relational Algebra for ruby
 
-Jekyll also offers powerful support for code snippets:
+complicated queries can be easier to maintain if they are built up from smaller, easier to understand pieces.
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, SQLAlchemy"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
+This is where arel comes in.  You can build a query out of objects, and your query will be valid at each step of construction.  (They call it closure under composition)
 
-and graphviz visualizations:
+[arel official location](https://github.com/rails/rails/tree/main/activerecord/lib/arel)
 
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}
+This one is going to take some research, apparently the docs are gone and they are wanting to re-work the API.
+
+That just means writing some tests to make sure the SQL generated is the same even after upgrades, when I have some complicated things implemented.  Getting some CTE queries going in AREL implementations would be nice, as well as the no-store-nulls large data tables.
+
+I should publish them as a public arel demo, because they are pretty.

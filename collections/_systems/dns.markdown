@@ -1,9 +1,12 @@
 ---
-layout: post
-title:  "DNS"
-date:   2024-07-16 00:14:50
-categories: site
+name: DNS
+title:  name resolution
+description: setting up DNS to work for you
 ---
+# BIND
+# Zone Files
+# Star Resolvers
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-dns.markdown
 
 [example link](http://example.org)

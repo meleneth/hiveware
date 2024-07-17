@@ -1,9 +1,15 @@
 ---
-layout: post
-title:  "xen"
-date:   2024-07-16 00:00:01
-categories: site
+name: Xen
+title:  VM Hypervisor
+description: Installing and using Xen for peace of mind and resource management
 ---
+# VM Overhead
+# LVM
+# Filesystem Considerations
+# Domain-0
+# making new VM's
+# removing old VM's
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-xen.markdown
 
 [example link](http://example.org)

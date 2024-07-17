@@ -1,9 +1,13 @@
 ---
-layout: post
-title:  "Networks"
-date:   2024-07-16 00:14:58
-categories: site
+name: networks
+title:  TCP/IP
+description: networking, setting it up and looking for issues
 ---
+# MAC address
+# IP Address
+# Multiple Interfaces
+# Multiple IP's on the Same Interface
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-networks.markdown
 
 [example link](http://example.org)

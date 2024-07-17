@@ -1,8 +1,7 @@
 ---
-layout: post
-title:  "alacritty"
-date:   2024-07-16 20:51:51
-categories: site
+name: Alacritty
+title:  OpenGL Terminal Emulator
+description: check it out
 ---
 
 if your linux boxes don't have termcap entries for alacritty, you will need to install it in order for things like tmux or arrow keys to work correctly.

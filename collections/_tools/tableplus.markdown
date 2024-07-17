@@ -1,8 +1,7 @@
 ---
-layout: post
-title:  "tableplus"
-date:   2024-07-16 21:10:53
-categories: site
+name: tableplus
+title:  joyful SQL interface
+description: MacOS, Windows, and Ubuntu
 ---
 
 [tableplus](https://tableplus.com/)
