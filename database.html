@@ -1,0 +1,14 @@
+---
+layout: default
+title: database
+---
+<h1>Database</h1>
+
+<ul>
+  {% for database in site.database %}
+    <li>
+      <h2>{{ database.name }}</h2>
+      <p>{{ database.content | markdownify }}</p>
+    </li>
+  {% endfor %}
+</ul>

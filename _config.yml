@@ -66,3 +66,5 @@ collections:
     output: true
   projects:
     output: true
+  database:
+    output: true
