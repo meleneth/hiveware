@@ -1,32 +1,10 @@
 ---
-layout: post
-title:  "Ansible"
-date:   2024-07-17 03:38:20
-categories: site
+title: Ansible
+description: Ansible for host configuration and fleet management
+uses: ssh python
 ---
-Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-17-ansible.markdown
+For basic fleet management, including configuration and package management Ansible works great.
 
-[example link](http://example.org)
+It does require Python to be installed network wide, but that's not the worst thing in the world.
 
-Jekyll also offers powerful support for code snippets:
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, Ansible"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
-
-and graphviz visualizations:
-
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}

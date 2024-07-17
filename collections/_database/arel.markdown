@@ -11,6 +11,7 @@ complicated queries can be easier to maintain if they are built up from smaller,
 This is where arel comes in.  You can build a query out of objects, and your query will be valid at each step of construction.  (They call it closure under composition)
 
 [arel official location](https://github.com/rails/rails/tree/main/activerecord/lib/arel)
+[documentation](https://www.rubydoc.info/gems/arel)
 
 This one is going to take some research, apparently the docs are gone and they are wanting to re-work the API.
 

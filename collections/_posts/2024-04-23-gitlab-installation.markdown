@@ -79,37 +79,11 @@ but even that is a distraction.
 
 The now: terraform from flapjacks doing an apt-get update ; apt-get upgrade on snapdragons
 
+... but that's ansible's job?  
 
+I think I like using Ansible *and* Terraform for now.  Package management via terraform feels weird.
 
+But none of this has gitlab installed.
 
+My main gitlab is fully upgraded and working well, so I can probably just document that and it will be good enough..
 
-
-
-
-
-Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-04-23-gitlab-installation.markdown
-
-[example link](http://example.org)
-
-Jekyll also offers powerful support for code snippets:
-
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, gitlab installation"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
-
-and graphviz visualizations:
-
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}
