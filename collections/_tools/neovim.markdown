@@ -5,7 +5,7 @@ date:   2024-07-15 23:58:21
 categories: site
 ---
 
-[https://github.com/neovim/neovim/blob/master/INSTALL.md](neovim INSTALL.md)
+[neovim INSTALL.md](https://github.com/neovim/neovim/blob/master/INSTALL.md)
 
 I end up using the AppImage binary on my linux boxes, running from ~/bin 
 
@@ -17,7 +17,7 @@ chmod u+x nvim.appimage
 
 I don't know enough about all the fancy neovim plugins, I just want as many batteries as possible so I can start learning what helps and what gets in the way.  If I have opinions later I can make changes, for now I'm using out of the box lazyvim.
 
-[https://www.lazyvim.org/installation](lazyvim installation)
+[lazyvim](https://www.lazyvim.org/installation)
 
 after installing lazyvim, make sure to run
 
@@ -34,7 +34,7 @@ how do I find out what my leader key is?
 
 apparently it's space, so space f f will open up telescope to fuzzy find files.  Neat.
 
-[https://github.com/nvim-telescope/telescope.nvim](telescope)
+[telescope](https://github.com/nvim-telescope/telescope.nvim)
 {% highlight bash %}
 :checkhealth telescope
 {% endhighlight %}
