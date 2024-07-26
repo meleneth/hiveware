@@ -4,6 +4,10 @@ title:  "Network Map"
 date:   2024-07-26 10:12:01
 categories: site
 ---
+A Network map is the start of your system.
+
+
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-26-network-map.markdown
 
 [example link](http://example.org)
