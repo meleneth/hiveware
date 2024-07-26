@@ -1,0 +1,16 @@
+---
+layout: default
+title: practices
+---
+<h1>Practices</h1>
+
+<ul>
+  {% for practice in site.practices %}
+    <li>
+      <h2>{{ practice.name }}</h2>
+      <h4>{{ practice.title }}</h4>
+      <p>{{ practice.description }}</p>
+      <p>{{ practice.content | markdownify }}</p>
+    </li>
+  {% endfor %}
+</ul>

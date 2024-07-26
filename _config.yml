@@ -56,6 +56,8 @@ plugins:
 #   - vendor/ruby/
 
 collections:
+  practices:
+    output: true
   tools:
     output: true
   frameworks:
