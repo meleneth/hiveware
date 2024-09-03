@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Xen
 title:  VM Hypervisor
 description: Installing and using Xen for peace of mind and resource management

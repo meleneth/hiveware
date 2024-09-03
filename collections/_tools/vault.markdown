@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: value
 title: secrets management
 description: more great stuff from Hashicorp

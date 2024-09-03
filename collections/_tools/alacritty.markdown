@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Alacritty
 title:  OpenGL Terminal Emulator
 description: check it out

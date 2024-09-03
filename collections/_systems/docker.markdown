@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Docker
 title:  Build and run Containers
 description: OG of the container scene 

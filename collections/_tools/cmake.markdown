@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: cmake
 title:  build system for modern c++
 description: check it out

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: GitLab
 title:  source control that you control
 description: running gitlab as a local service along with CI task runner support

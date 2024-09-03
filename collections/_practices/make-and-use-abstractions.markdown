@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "make and use abstractions"
 date:   2024-07-26 08:47:39
 categories: site

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Ruby
 title:  Scripting with a Strong Ecosystem
 description: Ruby is beloved.  It has a large community and is constantly improving.

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: jekyll
 title:  static site generator
 description: ruby based tool

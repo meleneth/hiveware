@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "ssh"
 date:   2024-07-17 03:32:33
 categories: site

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: tableplus
 title:  joyful SQL interface
 description: MacOS, Windows, and Ubuntu

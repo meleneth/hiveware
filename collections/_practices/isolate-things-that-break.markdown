@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "isolate things that break"
 date:   2024-07-26 10:34:26
 categories: site

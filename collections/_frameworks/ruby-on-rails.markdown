@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Ruby on Rails
 title:  OG web framework
 description: Ruby on Rails is the OG of web frameworks

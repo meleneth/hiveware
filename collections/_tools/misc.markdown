@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "misc"
 date:   2024-07-17 03:46:29
 categories: site

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "build libraries"
 date:   2024-07-26 08:47:58
 categories: site

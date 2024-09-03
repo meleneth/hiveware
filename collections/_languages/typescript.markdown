@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Typescript
 title:  Javascript + types
 description: Surprisingly good

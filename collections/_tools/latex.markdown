@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "LaTeX"
 date:   2024-07-17 04:52:27
 categories: site

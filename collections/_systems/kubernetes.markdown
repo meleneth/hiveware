@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 name: Kubernetes
 title:  cloud computing via container orchestration
 description: How to run a local kubernetes cluster for development purposes via KIND

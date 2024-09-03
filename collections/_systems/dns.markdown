@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  name resolution
 description: setting up DNS to work for you
 ---

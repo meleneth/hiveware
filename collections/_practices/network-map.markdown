@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title:  "Network Map"
 date:   2024-07-26 10:12:01
 categories: site
