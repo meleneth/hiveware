@@ -7,6 +7,13 @@ title: Tools
 <ul>
   {% for tool in site.tools %}
     <li>
+      <h2><a href="{{ tool.url }}">{{ tool.name }}</a></h2>
+      <h4>{{ tool.title }}</h4>
+      <p>{{ tool.description }}</p>
+    </li>
+  {% endfor %}
+  {% for tool in site.tools %}
+    <li>
       <h2>{{ tool.name }}</h2>
       <h4>{{ tool.title }}</h4>
       <p>{{ tool.description }}</p>

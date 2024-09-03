@@ -7,6 +7,13 @@ title: frameworks
 <ul>
   {% for framework in site.frameworks %}
     <li>
+      <h2><a href="{{ framework.url }}">{{ framework.name }}</a></h2>
+      <h4>{{ framework.title }}</h4>
+      <p>{{ framework.description }}</p>
+    </li>
+  {% endfor %}
+  {% for framework in site.frameworks %}
+    <li>
       <h2>{{ framework.name }}</h2>
       <h4>{{ framework.title }}</h4>
       <p>{{ framework.description }}</p>

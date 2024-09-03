@@ -7,6 +7,13 @@ title: practices
 <ul>
   {% for practice in site.practices %}
     <li>
+      <h2><a href="{{ practice.name }}">{{ practice.name }}</a></h2>
+      <h4>{{ practice.title }}</h4>
+      <p>{{ practice.description }}</p>
+    </li>
+  {% endfor %}
+  {% for practice in site.practices %}
+    <li>
       <h2>{{ practice.name }}</h2>
       <h4>{{ practice.title }}</h4>
       <p>{{ practice.description }}</p>

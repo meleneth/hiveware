@@ -6,13 +6,12 @@ title: languages
 
 <ul>
   {% for language in site.languages %}
-  <li>
-    <h2><a href="{{ language.url }}">{{ language.name }}</a></h2>
-    <h4>{{ language.title }}</h4>
-    <p>{{ language.description }}</p>
-  </li>
-{% endfor %}
-
+    <li>
+      <h2><a href="{{ language.url }}">{{ language.name }}</a></h2>
+      <h4>{{ language.title }}</h4>
+      <p>{{ language.description }}</p>
+    </li>
+  {% endfor %}
   {% for language in site.languages %}
     <li>
       <h2>{{ language.name }}</h2>

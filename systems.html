@@ -7,6 +7,13 @@ title: systems
 <ul>
   {% for system in site.systems %}
     <li>
+      <h2><a href="{{ system.url }}">{{ system.name }}</a></h2>
+      <h4>{{ system.title }}</h4>
+      <p>{{ system.description }}</p>
+    </li>
+  {% endfor %}
+  {% for system in site.systems %}
+    <li>
       <h2>{{ system.name }}</h2>
       <h4>{{ system.title }}</h4>
       <p>{{ system.description }}</p>

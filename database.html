@@ -7,6 +7,13 @@ title: database
 <ul>
   {% for database in site.database %}
     <li>
+      <h2><a href="{{ database.url }}">{{ database.name }}</a></h2>
+      <h4>{{ database.title }}</h4>
+      <p>{{ database.description }}</p>
+    </li>
+  {% endfor %}
+  {% for database in site.database %}
+    <li>
       <h2>{{ database.name }}</h2>
       <h4>{{ database.title }}</h4>
       <p>{{ database.description }}</p>
