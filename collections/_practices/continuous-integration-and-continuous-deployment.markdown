@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "Continuous Integration and Continuous Deployment"
 date:   2024-07-26 08:48:45
 categories: site

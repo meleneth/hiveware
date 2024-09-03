@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "DHCP"
 date:   2024-07-17 05:00:10
 categories: site

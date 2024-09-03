@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Ansible
 description: Ansible for host configuration and fleet management
 uses: ssh python

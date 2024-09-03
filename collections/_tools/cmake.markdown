@@ -1,4 +1,5 @@
 ---
+layout: default
 name: cmake
 title:  build system for modern c++
 description: check it out

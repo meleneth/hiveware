@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "apt"
 date:   2024-07-17 03:33:27
 categories: site

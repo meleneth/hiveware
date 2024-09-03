@@ -1,5 +1,5 @@
 ---
-name: DNS
+layout: default
 title:  name resolution
 description: setting up DNS to work for you
 ---

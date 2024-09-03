@@ -1,4 +1,5 @@
 ---
+layout: default
 name: Typescript
 title:  Javascript + types
 description: Surprisingly good
@@ -30,3 +31,5 @@ export type Variable = {
 
 # Type Checking
 # Prettifier
+# Vue.js
+# Machina.js

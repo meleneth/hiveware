@@ -1,4 +1,5 @@
 ---
+layout: default
 name: tmux
 title:  screen with splits
 description: tmux is a terminal multiplexer.

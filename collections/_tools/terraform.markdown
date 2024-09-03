@@ -1,4 +1,5 @@
 ---
+layout: default
 name: terraform
 title:  infrastructure management
 description: Configuration value snapshotter and differ

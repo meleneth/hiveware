@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "git"
 date:   2024-07-26 07:42:59
 categories: site

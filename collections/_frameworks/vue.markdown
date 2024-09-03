@@ -1,4 +1,5 @@
 ---
+layout: default
 name: Vue.JS
 title:  modern, reactive web components
 description: A delightful to use frontend framework with lots of quality of life

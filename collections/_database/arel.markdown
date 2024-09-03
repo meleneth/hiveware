@@ -1,4 +1,5 @@
 ---
+layout: default
 name: ARel
 title:  Relational Algebra for ruby
 description: Build complicated SQL via ruby objects

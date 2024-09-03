@@ -1,4 +1,5 @@
 ---
+layout: default
 name: jekyll
 title:  static site generator
 description: ruby based tool

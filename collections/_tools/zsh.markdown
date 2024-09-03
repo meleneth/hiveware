@@ -1,4 +1,5 @@
 ---
+layout: default
 name: zsh
 title: Shell for moderns
 description: make your shell interactivity pop with a good theme for oh-my-zsh on zsh

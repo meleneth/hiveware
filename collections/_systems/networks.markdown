@@ -1,4 +1,5 @@
 ---
+layout: default
 name: networks
 title:  TCP/IP
 description: networking, setting it up and looking for issues

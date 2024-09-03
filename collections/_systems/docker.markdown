@@ -1,4 +1,5 @@
 ---
+layout: default
 name: Docker
 title:  Build and run Containers
 description: OG of the container scene 
@@ -20,5 +21,6 @@ When you need multiple containers to start together and are not yet ready for Ku
 
 It will allow you to build and start the containers all at once.
 # The Outer Limits - Multi Environment
+
 # Private Registry
 # cross-arch building with buildx

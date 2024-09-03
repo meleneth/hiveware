@@ -1,4 +1,5 @@
 ---
+layout: default
 name: Sqlite
 title:  Database as a File as a Library
 description: a fast, capable SQL server for limited applications

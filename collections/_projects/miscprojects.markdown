@@ -1,10 +1,9 @@
 ---
-name: VueMaker
-title:  design a Vue.js app from types through pinia and into views and components
+layout: default
+name: MiscProjects
+title:  things that dont deserve their own page
 description: check it out
 ---
 
-# Defining Types
-# Defining Stores
-# Defining Views
-# Defining Components
+bootloader
+cnegng

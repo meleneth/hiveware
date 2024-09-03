@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "tailwind"
 date:   2024-07-17 03:45:24
 categories: site

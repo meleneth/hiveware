@@ -1,4 +1,5 @@
 ---
+layout: default
 name: value
 title: secrets management
 description: more great stuff from Hashicorp

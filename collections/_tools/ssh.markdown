@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "ssh"
 date:   2024-07-17 03:32:33
 categories: site
@@ -8,6 +8,7 @@ categories: site
 # What are Keys
 # Generating Keys
 # Distributing your Public Key
+
 # What the Heck is going on with server identity keys?
 
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-17-ssh.markdown

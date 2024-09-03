@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title:  "PostgreSQL"
 date:   2024-07-17 03:31:45
 categories: site

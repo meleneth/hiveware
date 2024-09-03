@@ -1,4 +1,5 @@
 ---
+layout: default
 name: neovim
 title: heir apparent to vim
 description: neovim + lazyvim = <3
