@@ -3,7 +3,16 @@ name: Kubernetes
 title:  cloud computing via container orchestration
 description: How to run a local kubernetes cluster for development purposes via KIND
 ---
-# 
+# First off, a disclaimer
+
+1. You do not need this
+1. You do not need this
+1. You do not need this
+
+# ok, moving on
+
+
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-16-kubernetes.markdown
 
 [example link](http://example.org)
