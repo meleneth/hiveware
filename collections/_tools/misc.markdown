@@ -10,5 +10,5 @@ Tools that are too small to need their own pages
 thesilversearcher - ag, searches contents of the current directory super fast
 duf - friendly du
 htop - friendly top
-
+ncdu - find disk hogs
 

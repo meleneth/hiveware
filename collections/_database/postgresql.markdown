@@ -4,6 +4,20 @@ title:  "PostgreSQL"
 date:   2024-07-17 03:31:45
 categories: site
 ---
+# Why Not to Store Nulls
+
+# Partitions
+
+# CTE
+{% highlight sql %}
+SELECT * FROM some_table WHERE some_field = 'foo'
+{% endhighlight %}
+
+# Foreign Data Wrappers
+# JSON support
+# column swizzling with panache
+# Custom Plugins
+
 Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-17-postgresql.markdown
 
 [example link](http://example.org)
