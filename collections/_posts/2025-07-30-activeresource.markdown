@@ -9,7 +9,7 @@ ActiveResource is a library that got removed from Ruby on Rails.
 
 It's supposed to let you access a remote object somewhat like you would a local model.
 
-Out of the box, the rails Rest model can be 'a bit awkward' for using these things - for values of it's very easy to transfer the entire table and do local filtering, which 'doesnt scale' as the kids say.
+Out of the box, the rails Rest model can be 'a bit awkward' for using these things - for values of it's very easy to transfer the entire table and do local filtering, which 'doesn't scale' as the kids say.
 
 So we made lib/mel/filterable.rb
 
@@ -78,3 +78,6 @@ org_accounts = OrganizationAccount.find(:all, params: { organization_id: org_acc
 {% endhighlight %}
 
 without bringing the whole table local and filtering it the hard way.
+
+What might not be immediately visible here is that the filters support arrays - you can ask for multiple objects at the same time, and they will be returned in 1 HTTP call that corresponds to 1 SQL query, and retrieve multiple objects.
+
