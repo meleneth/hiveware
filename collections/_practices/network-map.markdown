@@ -6,31 +6,9 @@ categories: site
 ---
 A Network map is the start of your system.
 
+Network Map is related to [DHCP]({{ "/systems/dhcp/" | relative_url }})
+and [IP Addresses]({{ "/systems/ip/" | relative_url }})
 
+This isn't complicated, it's just writing down the IP address, MAC address, and hostname for everything on your network that you care about.  I usually just do this in google sheets.  It takes very little time, and when you come back next year it saves you a lot of time.
 
-Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-26-network-map.markdown
-
-[example link](http://example.org)
-
-Jekyll also offers powerful support for code snippets:
-
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, Network Map"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
-
-and graphviz visualizations:
-
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}
+You can set the DHCP server to static assign addresses to known MAC addresses.

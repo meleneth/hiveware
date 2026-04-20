@@ -54,7 +54,7 @@ and add a bit to the controller (authorization calls omitted)
 
 {% highlight ruby %}
 class OrganizationAccountsController < ApplicationController
-    before_action :require_filters, only: [ :index ]
+before_action :require_filters, only: [ :index ]
 
     def require_filters
         if params.slice(*OrganizationAccount.allowed_filters).blank?
@@ -69,6 +69,7 @@ class OrganizationAccountsController < ApplicationController
         results = OrganizationAccount.where(*filters)
         render json: results
     end
+
 end
 {% endhighlight %}
 
@@ -80,4 +81,25 @@ org_accounts = OrganizationAccount.find(:all, params: { organization_id: org_acc
 without bringing the whole table local and filtering it the hard way.
 
 What might not be immediately visible here is that the filters support arrays - you can ask for multiple objects at the same time, and they will be returned in 1 HTTP call that corresponds to 1 SQL query, and retrieve multiple objects.
+
+{% highlight ruby %}
+accounts_to_load = ['43ef7000-f81d-4402-a513-263bc6016be0', '194f08f2-3763-4a54-b07f-0d378cbb3d4d']
+accounts = Account.find(:all, params: {id: accounts_to_load})
+{% endhighlight %}
+
+If you need to encode array-style params via Faraday, it can be done like this:
+{% highlight ruby %}
+  def self.user_can(user_id, scope_type, permission, scope_id)
+    scope_ids = Array(scope_id)
+    query_string = URI.encode_www_form(scope_ids.map { |id| ["scope_id[]", id] })
+
+    url = "#{Env::AUTHORIZATION_SERVICE_API_BASE_URL}/can/#{scope_type}/#{permission}?#{query_string}"
+
+    response = Faraday.get(url) do |req|
+      req.headers["pad-user-id"] = user_id
+    end
+
+    response.status == 200
+  end
+{% endhighlight %}
 

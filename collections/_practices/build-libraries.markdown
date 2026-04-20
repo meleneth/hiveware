@@ -4,29 +4,12 @@ title:  "build libraries"
 date:   2024-07-26 08:47:58
 categories: site
 ---
-Find me in /home/meleneth/Documents/hiveware/collections/_posts/2024-07-26-build-libraries.markdown
 
-[example link](http://example.org)
+In the spirit of "Make and Use Abstractions", "Make Smaller Things".
 
-Jekyll also offers powerful support for code snippets:
+Making libraries in your language of choice to capture bits of your codebase is incredibly valuable.
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, build libraries"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
+Having a spot that functionality naturally belongs in, and where other functionality does not belong, helps clarify concepts.
 
-and graphviz visualizations:
+Another great thing about making libraries is deprecation - once you don't use it anymore, you can delete it!
 
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}
