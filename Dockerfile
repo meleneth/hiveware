@@ -1,4 +1,4 @@
-FROM ruby:3.1.4-bullseye as build
+FROM ruby:3.4-trixie as build
 RUN apt-get update -qq && apt-get install -y graphviz
 WORKDIR /myapp
 COPY Gemfile /myapp/Gemfile

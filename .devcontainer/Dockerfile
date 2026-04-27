@@ -1,5 +1,5 @@
 # .devcontainer/Dockerfile
-FROM ruby:3.1.4-bullseye
+FROM ruby:3.4-trixie
 
 RUN apt-get update -qq \
     && apt-get install -y --no-install-recommends \
