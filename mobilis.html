@@ -1,0 +1,23 @@
+---
+layout: default
+title: Mobilis
+---
+<h1>Mobilis</h1>
+
+<ul>
+  {% for mobilis_article in site.mobilis %}
+  <li>
+    <h2><a href="{{ mobilis_article.url }}">{{ mobilis_article.name }}</a></h2>
+    <h4>{{ mobilis_article.title }}</h4>
+    <p>{{ mobilis_article.description }}</p>
+  </li>
+  {% endfor %}
+  {% for mobilis_article in site.mobilis %}
+  <li>
+    <h2>{{ mobilis_article.name }}</h2>
+    <h4>{{ mobilis_article.title }}</h4>
+    <p>{{ mobilis_article.description }}</p>
+    <p>{{ mobilis_article.content | markdownify }}</p>
+  </li>
+  {% endfor %}
+</ul>
